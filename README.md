@@ -6,13 +6,13 @@
 - 单链接采集才用到付费服务（Get笔记提正文 + TikHub 补资料），按需启用。
 - AI 生成一句话选题走本机已登录的 Claude Code / Codex / WorkBuddy，不另买模型 API。
 
-## 三步上手
+## 怎么装
 
-把下面这段话发给你的 Claude Code（或 Codex / WorkBuddy）：
+把下面这段话发给你的 AI（Claude Code / Codex / WorkBuddy，哪个已登录用哪个）：
 
-> 帮我把这个仓库搭成一个能用的选题工作台。先读《搭建手册.md》，然后一步步装：装 Python、uv、Playwright，clone MediaCrawler 到仓库根，init 工作台，启动，验证关键词采集（小红书扫码、抖音扫码）。搭完告诉我怎么打开。
+> 帮我把这个仓库 clone 下来、搭成一个能用的选题工作台：https://github.com/xiangqian-123/ai-media-library-workbench 。先读《搭建手册.md》，然后一步步装：装 Python、uv、Playwright，clone MediaCrawler，init 工作台，启动，验证关键词采集（小红书扫码、抖音扫码）。搭完告诉我怎么打开。
 
-AI 会自己装依赖、适配路径、排错。
+剩下的 clone、装依赖、排错全是 AI 的活，装完它会给你一个本机地址，浏览器打开就是工作台。
 
 ## 目录
 
