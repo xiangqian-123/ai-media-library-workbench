@@ -1,0 +1,24 @@
+# 第三方采集器（AI clone 官方仓库，不进本仓库）
+MediaCrawler/
+
+# Python
+__pycache__/
+*.pyc
+
+# 工作台运行时数据（在 PROJECT 目录 init 产生，不应提交）
+data/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# 抖音采集器登录态与采集产物
+douyin/chrome_data/
+douyin/output/
+
+# 凭证（绝不提交）
+凭证.json
+credentials.json
+
+# 系统
+.DS_Store
+Thumbs.db
